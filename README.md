@@ -9,6 +9,8 @@
 
 ### Translated Books
 
+- [《C++ API设计 (第2版)》](https://item.jd.com/15443086.html)
+
 - [《C++23高级编程 (第6版)》](https://item.jd.com/10168368653888.html)
 
 - [《C++ 20模板元编程》](https://item.jd.com/15103016.html)
